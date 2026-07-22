@@ -1,0 +1,45 @@
+<!DOCTYPE html><html><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>TravelNest Register</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins}
+body{display:flex;justify-content:center;align-items:center;min-height:100vh;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80') center/cover}
+.card{width:420px;background:rgba(255,255,255,.15);backdrop-filter:blur(16px);padding:28px;border-radius:18px;color:#fff}
+input,select{width:100%;padding:12px;margin:8px 0;border:none;border-radius:8px;background:rgba(255,255,255,.18);color:#fff}
+option{color:#000}button{width:100%;padding:13px;border:none;border-radius:8px;background:#00a8cc;color:#fff;font-size:16px;cursor:pointer}
+button:hover{transform:scale(1.03)}
+.bar{height:8px;background:#ddd;border-radius:6px;overflow:hidden}.fill{height:100%;width:0;background:red;transition:.3s}
+small,a,label{color:#fff}p{text-align:center;margin-top:12px}
+</style></head><body>
+<div class='card'><h2>Create Account</h2>
+<form id='reg'>
+<input id='name' placeholder='Full Name' required>
+<input id='email' type='email' placeholder='Email' required>
+<input id='phone' pattern='[0-9]{10}' placeholder='Phone (10 digits)' required>
+<select id='gender'><option>Male</option><option>Female</option><option>Other</option></select>
+<select id='country'><option>India</option><option>USA</option><option>UK</option><option>Australia</option></select>
+<input id='pass' type='password' placeholder='Password' required>
+<div class='bar'><div class='fill' id='fill'></div></div>
+<small id='txt'>Strength</small>
+<input id='cpass' type='password' placeholder='Confirm Password' required>
+<label><input type='checkbox' required style='width:auto'> I accept Terms</label>
+<button>Register</button>
+<p>Already registered? <a href='login.html'>Login</a></p>
+</form></div>
+<script>
+pass.oninput=()=>{
+let v=pass.value,s=0;
+if(v.length>=8)s++;if(/[A-Z]/.test(v))s++;if(/[0-9]/.test(v))s++;if(/[^A-Za-z0-9]/.test(v))s++;
+let w=[0,25,50,75,100][s],c=['red','orangered','orange','gold','lime'][s];
+fill.style.width=w+'%';fill.style.background=c;
+txt.innerText=['Very Weak','Weak','Medium','Strong','Excellent'][s];
+}
+reg.onsubmit=e=>{
+e.preventDefault();
+if(pass.value!==cpass.value){alert('Passwords do not match');return;}
+let user={name:name.value,email:email.value,phone:phone.value,gender:gender.value,country:country.value,password:pass.value};
+localStorage.setItem('travelUser',JSON.stringify(user));
+alert('Registration Successful!');
+location='login.html';
+}
+</script></body></html>

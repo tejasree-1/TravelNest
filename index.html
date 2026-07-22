@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelNest - Explore the World</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>🌏 TravelNest</h2>
+        <!-- <div class="scroll-text">
+        <h3>
+            ✈️ Explore the World  🏝️ Plan Your Dream Vacation 
+        </h3>
+    </div> -->
+        <!-- <ul>
+            <li id="f">Home</li>
+            <li id="b">Destinations</li>
+            <li id="c">Packages</li>
+            <li id="d">About</li>
+            <li id="e">Contact</li>
+        </ul> -->
+
+
+        <ul>
+    <li id="f">Home</li>
+    <li id="b">Destinations</li>
+    <li id="c">Packages</li>
+    <li id="d">About</li>
+    <li id="e">Contact</li>
+    
+
+    <li>
+        <a href="login.html" class="nav-btn">Login</a>
+    </li>
+
+    <li>
+        <a href="register.html" class="nav-btn register">Register</a>
+    </li>
+    <li><a href="dashboard.html" class="nav-btn">Dashboard</a></li>
+</ul>
+
+
+        <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search...">
+    <button id="searchBtn">
+        <i class="fas fa-search"></i>
+    </button>
+</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="scroll-text">
+        <h1>
+            ✈️ Explore the World  🏝️ Plan Your Dream Vacation 
+        </h1>
+    </div>
+            <h1>Explore The World With Us</h1>
+            <p>
+                Discover beautiful destinations, affordable travel packages,
+                and unforgettable experiences.
+            </p>
+
+            <!-- <a href="#packages" class="btn">Book Now</a>-->
+
+            <div class="hero-buttons">
+
+    <a href="#packages" class="btn">
+        📦 Book Now
+    </a>
+
+    <a href="#destinations" class="btn secondary-btn">
+        🌍 Explore More
+    </a>
+
+</div>
+        </div>
+    </section>
+
+    <!-- Destinations -->
+    <section class="section" id="destinations">
+
+        <h2 class="title">Popular Destinations</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <a href="paris.html" target="blank"><img src="images/paris.webp" alt="Paris"></a>
+                <h3>Paris</h3>
+                <p>Experience the city of love and iconic landmarks.</p>
+            </div>
+
+            <div class="card">
+                <a href="bali.html" target="blank"><img src="images/balli.jpg" alt="Bali"></a>
+                <h3>Bali</h3>
+                <p>Relax on tropical beaches with stunning landscapes.</p>
+            </div>
+
+            <div class="card">
+                <a href="maldives.html" target="blank"><img src="images/maldives.jpg" alt="Maldives"></a>
+                <h3>Maldives</h3>
+                <p>Luxury resorts surrounded by crystal-clear waters.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Packages -->
+    <section class="section package-section" id="packages">
+
+        <h2 class="title">Tour Packages</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Silver Package</h3>
+                <p>3 Days / 2 Nights</p>
+                <h4>₹14,999</h4>
+            </div>
+
+            <div class="card">
+                <h3>Gold Package</h3>
+                <p>5 Days / 4 Nights</p>
+                <h4>₹29,999</h4>
+            </div>
+
+            <div class="card">
+                <h3>Platinum Package</h3>
+                <p>7 Days / 6 Nights</p>
+                <h4>₹49,999</h4>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+
+        <h2 class="title">About Us</h2>
+
+        <p>
+            TravelNest is your trusted travel partner, offering domestic
+            and international holiday packages at affordable prices.
+            Our mission is to make every journey memorable through
+            personalized travel experiences and excellent customer service.
+        </p>
+
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+
+        <h2 class="title">Contact Us</h2>
+
+        <form>
+
+            <input type="text" placeholder="Your Name">
+
+            <input type="email" placeholder="Your Email">
+
+            <textarea rows="5" placeholder="Your Message"></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>TravelNest</h3>
+
+        <p>Explore • Dream • Discover</p>
+
+        <div class="social">
+
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-youtube"></i>
+
+        </div>
+
+        <p>&copy; 2026 TravelNest. All Rights Reserved.</p>
+
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+</html>

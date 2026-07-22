@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paris Tour | TravelNest</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    /* background:#f5f7fb; */
+    color:#333;
+    line-height:1.6;
+    background-color:bisque;
+}
+
+/* Hero */
+
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("images/paris-banner.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+
+
+     background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1600&q=80");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.hero h1{
+    font-size:60px;
+}
+
+.hero p{
+    margin:20px 0;
+    font-size:22px;
+}
+
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    background:#ff9800;
+    color:white;
+    padding:12px 30px;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#e68900;
+}
+
+section{
+    padding:60px 8%;
+}
+
+.title{
+    text-align:center;
+    font-size:38px;
+    color:#0b3d91;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:flex;
+    gap:25px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:300px;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    overflow:hidden;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+    color:#0b3d91;
+}
+
+.card p{
+    padding:0 15px 20px;
+}
+
+.info{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.info-box{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.info-box h2{
+    color:#0b3d91;
+    margin-bottom:10px;
+}
+
+.about{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    font-size:18px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<section class="hero">
+
+<div>
+
+<h1>Paris, France</h1>
+
+<p>Experience the City of Love ❤️</p>
+
+<p>⭐⭐⭐⭐⭐ 4.9 (2,350 Reviews)</p>
+
+<a href="#booking" class="btn">Book Now</a>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Tour Information</h2>
+
+<div class="info">
+
+<div class="info-box">
+<h2>📍 Location</h2>
+<p>Paris, France</p>
+</div>
+
+<div class="info-box">
+<h2>🕒 Duration</h2>
+<p>5 Days / 4 Nights</p>
+</div>
+
+<div class="info-box">
+<h2>💰 Price</h2>
+<p>₹79,999 / Person</p>
+</div>
+
+<div class="info-box">
+<h2>👥 Group Size</h2>
+<p>20 Members</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">About Paris</h2>
+
+<p class="about">
+
+Paris is one of the world's most famous tourist destinations.
+Known for its romantic atmosphere, beautiful architecture,
+art museums, luxury shopping, delicious cuisine, and iconic
+landmarks, Paris offers unforgettable experiences for every traveler.
+
+</p>
+
+</section>
+
+<section>
+
+<h2 class="title">Top Attractions</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1549144511-f099e773c147?auto=format&fit=crop&w=600&q=80" alt="Eiffel Tower">
+<h3>Eiffel Tower</h3>
+<p>The most famous landmark in Paris.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1565967511849-76a60a516170?auto=format&fit=crop&w=600&q=80" alt="Louvre Museum">
+<h3>Louvre Museum</h3>
+<p>Home of the Mona Lisa painting.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1513883049090-d0b7439799bf?auto=format&fit=crop&w=600&q=80" alt="Disneyland Paris">
+<h3>Disneyland Paris</h3>
+<p>A magical experience for families.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=600&q=80" alt="Seine River Cruise">
+<h3>Seine River Cruise</h3>
+<p>Enjoy the beauty of Paris by boat.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522093007474-d86e9bf7ba6f?auto=format&fit=crop&w=600&q=80" alt="Notre Dame">
+<h3>Notre-Dame Cathedral</h3>
+<p>Historic Gothic cathedral.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&w=600&q=80" alt="Arc de Triomphe">
+<h3>Arc de Triomphe</h3>
+<p>One of France's iconic monuments.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PART 2 CONTINUES HERE -->
+```<!-- ================= BOOKING ================= -->
+
+<section id="booking">
+
+<h2 class="title">Book Your Maldives Tour</h2>
+
+<form style="max-width:600px;margin:auto;display:flex;flex-direction:column;gap:15px;">
+
+<input type="text" placeholder="Full Name" required
+style="padding:15px;border:1px solid #ccc;border-radius:8px;">
+
+<input type="email" placeholder="Email Address" required
+style="padding:15px;border:1px solid #ccc;border-radius:8px;">
+
+<input type="tel" placeholder="Phone Number" required
+style="padding:15px;border:1px solid #ccc;border-radius:8px;">
+
+<input type="date"
+style="padding:15px;border:1px solid #ccc;border-radius:8px;">
+
+<textarea rows="5" placeholder="Special Requests"
+style="padding:15px;border:1px solid #ccc;border-radius:8px;"></textarea>
+
+<button style="
+padding:15px;
+background:#00bcd4;
+color:white;
+border:none;
+border-radius:30px;
+font-size:18px;
+cursor:pointer;">
+Confirm Booking
+</button>
+
+</form>
+
+</section>
+
+<footer style="
+background:#0097a7;
+color:white;
+text-align:center;
+padding:35px;">
+
+<h2>TravelNest</h2>
+
+<p>Explore • Dream • Discover</p>
+
+<p style="margin:20px 0;">
+📞 +91 9876543210 |
+📧 travelnest@gmail.com
+</p>
+
+<a href="index.html"
+style="
+display:inline-block;
+padding:12px 25px;
+background:white;
+color:#0097a7;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;">
+⬅ Back to Home
+</a>
+
+<p style="margin-top:20px;">
+© 2026 TravelNest. All Rights Reserved.
+</p>
+
+</footer>
